@@ -12,6 +12,11 @@ This document captures how we work together in this repo. It reflects actual beh
 - When something is unclear or risky, ask before proceeding.
 - If a task cannot be completed, state why.
 
+## Multi-Agent Collaboration
+- For larger multi-step changes coordinated with another agent, ask the other agent to use Plan mode before implementation starts.
+- Use Plan mode especially when the work spans multiple phases, architectural decisions, or user-facing validation criteria.
+- Keep the collaboration loop explicit: align on the plan first, then review implementation against that plan.
+
 ## Editing & Review Defaults
 - Prefer minimal, targeted edits.
 - Avoid formatting unrelated code.
@@ -37,4 +42,3 @@ This document captures how we work together in this repo. It reflects actual beh
 - No destructive git commands unless you explicitly ask.
 - No undoing your unrelated changes.
 - Keep output focused on the task at hand.
-
